@@ -1,0 +1,67 @@
+# Dictionary Activities
+# =========================================
+
+# -----------------------------------------
+# Activity 1: Fill in the Blanks
+# -----------------------------------------
+
+student = {
+    "name": "Ana",
+    "age": 20,
+    "course": "IT"
+}
+
+print(student["name"])   # Should print Ana
+
+
+# -----------------------------------------
+# Activity 2: Add and Update
+# -----------------------------------------
+
+student = {
+    "name": "Ana",
+    "age": 20
+}
+
+# Add new key and value
+student["grade"] = 95
+
+# Update age
+student["age"] = 21
+
+print(student)
+
+
+# -----------------------------------------
+# Activity 3: Loop Through Dictionary
+# -----------------------------------------
+
+car = {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2020
+}
+
+# Print all keys and values
+for key, value in car.items():
+    print(key, ":", value)
+
+
+# -----------------------------------------
+# Activity 4: Mini Phonebook
+# -----------------------------------------
+
+phonebook = {
+    "Ana": "09123456789",
+    "John": "09987654321",
+    "Mark": "09112233445"
+}
+
+# Ask user for a name
+name = input("Enter a name: ")
+
+# Print the number
+if name in phonebook:
+    print("Phone Number:", phonebook[name])
+else:
+    print("Name not found.")
